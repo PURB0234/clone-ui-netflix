@@ -1,0 +1,44 @@
+[
+    {
+        "persentase": "90% Crime",
+        "title": "G 30 S PKI",
+        "poster": "assets/images/poster3.png",
+        "year": "1950",
+        "rating": "15+",
+        "season": "1 seasons",
+        "description": "Pembantaian para jendral indonesia yang dimana mereka diberondong tembakan dan dimasukan ke lubang buaya",
+        "starring": "DN.Aidit dan kawan-kawan"
+    },
+    {
+        "persentase": "90% War",
+        "title": "Battle Midway",
+        "poster": "assets/images/poster2.png",
+        "year": "1800",
+        "rating": "12+",
+        "season": "2 seasons",
+        "description": "Peperangan armada laut amerika serikat",
+        "starring": "Ujang kedu",
+        "movies":"assets/videos/midway.mp4"
+    },
+    {
+        "persentase":"95% Horor",
+        "title": "Lockdown",
+        "poster": "assets/images/poster4.png",
+        "year": "2020",
+        "rating": "45+",
+        "season":"3 seasons",
+        "description": "Angker boy",
+        "starring": "Jurig jarian"
+    },
+    {
+        "persentase": "100% War",
+        "title": "Battleships",
+        "poster": "assets/images/poster1.png",
+        "year": "2019",
+        "rating": "90+",
+        "season":"1 seasons",
+        "description":"Pertempuran alien x bapak-bapak reyot",
+        "starring": "Barudak bandung pride",
+        "movies": "assets/videos/battleships.mp4"
+    }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "persentase": "20% gaje",
+        "title": "Battleships",
+        "poster": "assets/images/poster1.png",
+        "year": "2000",
+        "rating": "20+",
+        "season": "0 season",
+        "description": "Perang seru",
+        "starring": "Barudak amerika"
+    },
+    {
+        "persentase": "20% gaje",
+        "title": "Battle Midway",
+        "poster": "assets/images/poster2.png",
+        "year": "2000",
+        "rating": "20+",
+        "season": "0 season",
+        "description": "Seru perang nyohhh",
+        "starring": "Barudak amerika belah dituna"
+    },
+    {
+        "persentase": "20% gaje",
+        "title": "Hati Merdeka",
+        "poster": "assets/images/poster10.png",
+        "year": "2000",
+        "rating": "20+",
+        "season": "0 season",
+        "description": "Minimal lalajo 1 kali 1 umur hidupmah sia teh goblog",
+        "starring": "Barudak indo pride"
+    },
+    {
+        "persentase": "20% gaje",
+        "title": "Dunkirk",
+        "poster": "assets/images/poster11.png",
+        "year": "2000",
+        "rating": "20+",
+        "season": "0 season",
+        "description": "Teuing iuemah",
+        "starring": "Teuing saha artis nage"
+    },
+    {
+        "persentase": "20% gaje",
+        "title": "The Yamato",
+        "poster": "assets/images/poster12.png",
+        "year": "2000",
+        "rating": "20+",
+        "season": "0 season",
+        "description": "Jepang eleh ku amerika",
+        "starring": "Barudak jepang pride"
+    }
+]

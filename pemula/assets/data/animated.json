@@ -1,0 +1,42 @@
+[
+    {
+        "persentase": "100% Sci-Fi",
+        "title": "Madagascar",
+        "poster": "assets/images/poster7.png",
+        "year": "2024",
+        "rating": "50+",
+        "season": "1 seasons",
+        "description": "Angkasa yang indah",
+        "starring": "Indra saputra"
+    },
+    {
+        "persentase":"100% Animated",
+        "title": "Inside Out",
+        "poster": "assets/images/poster8.png",
+        "year": "2022",
+        "rating": "12+",
+        "season": "1 seasons",
+        "description": "Animated ucing",
+        "starring": "Nayfa dan kawan-kawan"
+    },
+    {
+        "persentase":"100% Race",
+        "title": "Maze runner",
+        "poster": "assets/images/poster5.png",
+        "year": "",
+        "rating": "23+",
+        "season": "1 seasons",
+        "description": "Adrenalin sekali adik-adik",
+        "starring": "Pemabalap louis"
+    },
+    {
+        "persentase":"100% Crime",
+        "title": "G 30 S PKI",
+        "poster": "assets/images/poster3.png",
+        "year": "2000",
+        "rating": "46+",
+        "season": "1 seasons",
+        "description": "Rame pisan lah pokonamah buru lalajo",
+        "starring": "DN.Aidit dan kawan-kawan sekalian"
+    }
+]
